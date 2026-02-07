@@ -1,0 +1,163 @@
+{
+  "features": [
+    "Column1",
+    "st",
+    "dt",
+    "lbxin",
+    "Insulin",
+    "luxsmed",
+    "Glucose",
+    "tc",
+    "tcs",
+    "lbxtr",
+    "lbdldl",
+    "Pregnancies",
+    "BloodPressure",
+    "SkinThickness",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "numeric_features": [
+    "Column1",
+    "st",
+    "dt",
+    "lbxin",
+    "Insulin",
+    "luxsmed",
+    "Glucose",
+    "tc",
+    "tcs",
+    "lbxtr",
+    "lbdldl",
+    "Pregnancies",
+    "BloodPressure",
+    "SkinThickness",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "categorical_features": [],
+  "target_column": "diabetes",
+  "feature_stats": {
+    "Column1": {
+      "mean": 110638.2578125,
+      "std": 9427.668944296503,
+      "min": 93708.0,
+      "max": 124822.0,
+      "median": 112804.0
+    },
+    "st": {
+      "mean": 111.80434283088235,
+      "std": 38.19094818173231,
+      "min": 0.0,
+      "max": 228.0,
+      "median": 116.0
+    },
+    "dt": {
+      "mean": 65.927734375,
+      "std": 22.86619488550943,
+      "min": 0.0,
+      "max": 146.0,
+      "median": 70.0
+    },
+    "lbxin": {
+      "mean": 13.200616957720587,
+      "std": 20.30506480788617,
+      "min": 0.0,
+      "max": 512.5,
+      "median": 9.344999999999999
+    },
+    "Insulin": {
+      "mean": 81.29747931985294,
+      "std": 126.33899576565389,
+      "min": 0.0,
+      "max": 3075.0,
+      "median": 55.5
+    },
+    "luxsmed": {
+      "mean": 5.5372931985294125,
+      "std": 4.50528376748341,
+      "min": 0.0,
+      "max": 75.0,
+      "median": 4.9
+    },
+    "Glucose": {
+      "mean": 236.1750919117647,
+      "std": 85.81682415363808,
+      "min": 0.0,
+      "max": 400.0,
+      "median": 241.0
+    },
+    "tc": {
+      "mean": 166.9948299632353,
+      "std": 59.046046185906896,
+      "min": 0.0,
+      "max": 446.0,
+      "median": 172.0
+    },
+    "tcs": {
+      "mean": 4.318746553308824,
+      "std": 1.5269712528542105,
+      "min": 0.0,
+      "max": 11.53,
+      "median": 4.45
+    },
+    "lbxtr": {
+      "mean": 95.3802849264706,
+      "std": 90.14956947275131,
+      "min": 0.0,
+      "max": 2684.0,
+      "median": 79.0
+    },
+    "lbdldl": {
+      "mean": 97.01872702205883,
+      "std": 42.76812193804225,
+      "min": 0.0,
+      "max": 357.0,
+      "median": 98.0
+    },
+    "Pregnancies": {
+      "mean": 3.074563419117647,
+      "std": 1.028637870295237,
+      "min": 0.0,
+      "max": 17.0,
+      "median": 3.0
+    },
+    "BloodPressure": {
+      "mean": 71.74460018382354,
+      "std": 5.804478753196077,
+      "min": 0.0,
+      "max": 122.0,
+      "median": 72.0
+    },
+    "SkinThickness": {
+      "mean": 22.782628676470587,
+      "std": 4.786979321859234,
+      "min": 0.0,
+      "max": 99.0,
+      "median": 23.0
+    },
+    "BMI": {
+      "mean": 31.99934512867647,
+      "std": 2.340554794163717,
+      "min": 0.0,
+      "max": 67.1,
+      "median": 32.0
+    },
+    "DiabetesPedigreeFunction": {
+      "mean": 0.381268497242647,
+      "std": 0.10232025743897903,
+      "min": 0.078,
+      "max": 2.42,
+      "median": 0.3725
+    },
+    "Age": {
+      "mean": 29.374195772058822,
+      "std": 3.6926664977414103,
+      "min": 21.0,
+      "max": 81.0,
+      "median": 29.0
+    }
+  }
+}
